@@ -1,6 +1,6 @@
 {
   "name": "crawlora/modrinth",
-  "description": "Crawlora Modrinth API client with 34 endpoints for project search and metadata, versions, dependencies, collections, organizations, and file compatibility",
+  "description": "PHP client for Crawlora's hosted Modrinth API. Access project search and metadata, versions, dependencies, collections, organizations, and file compatibility.",
   "keywords": [
     "crawlora",
     "api-client",
@@ -41,6 +41,6 @@
   "homepage": "https://crawlora.net/?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=modrinth-php-homepage",
   "support": {
     "source": "https://github.com/Crawlora-org/crawlora-modrinth",
-    "docs": "https://crawlora.net/docs?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=modrinth-php-api-docs"
+    "docs": "https://github.com/Crawlora-org/crawlora-modrinth/blob/main/php/README.md"
   }
 }

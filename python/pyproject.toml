@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "crawlora-modrinth"
 version = "0.1.0"
-description = "Crawlora Modrinth API client with 34 endpoints for project search and metadata, versions, dependencies, collections, organizations, and file compatibility"
+description = "Python client for Crawlora's hosted Modrinth API. Access project search and metadata, versions, dependencies, collections, organizations, and file compatibility."
 readme = "README.md"
 keywords = ["crawlora", "api-client", "sdk", "web-scraping", "scraping-api", "modrinth", "modrinth-api", "modrinth-scraper", "modrinth-data", "modrinth-project-search-metadata", "modrinth-versions", "modrinth-dependencies", "modrinth-collections", "modrinth-organizations", "modrinth-file-compatibility"]
 requires-python = ">=3.10"
