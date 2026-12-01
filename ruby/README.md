@@ -2,6 +2,8 @@
 
 This Ruby gem calls Crawlora's hosted Modrinth API at `https://api.crawlora.net/api/v1`. It exposes 34 endpoints covering project search and metadata, versions, dependencies, collections, organizations, and file compatibility; it does not call or scrape Modrinth directly. Requests require your Crawlora API key and use your account's service plan.
 
+[Try in Playground](https://crawlora.net/playground?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=modrinth-ruby-playground) · [Sign up](https://crawlora.net/signup?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=modrinth-ruby-signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=modrinth-ruby-api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=modrinth-ruby-pricing)
+
 ## Install
 
 ```ruby

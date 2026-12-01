@@ -4,7 +4,7 @@ Gem::Specification.new do |spec|
   spec.name = "crawlora-modrinth"
   spec.version = Crawlora::Modrinth::VERSION
   spec.summary = "Modrinth API client for Crawlora (34 endpoints)"
-  spec.description = "Ruby client for Crawlora's hosted Modrinth API. Covers project search and metadata, versions, dependencies, collections, organizations, and file compatibility across 34 endpoints."
+  spec.description = "Ruby client for Crawlora's hosted Modrinth API. Access project search and metadata, versions, dependencies, collections, organizations, and file compatibility. Requires a Crawlora API key."
   spec.authors = ["Crawlora"]
   spec.license = "MIT"
   spec.required_ruby_version = ">= 2.6"
